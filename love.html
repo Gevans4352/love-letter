@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romance.exe</title>
+    <link rel="stylesheet" href="./love.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" href="./logo 1.svg">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logoWrapper">
+                <div class="logo">
+                    <i class="fa-solid fa-heart-circle-check"></i>
+                </div>
+            </div>
+            <h1>
+                Hey, Stranger
+            </h1>
+            <button class="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </header>
+        <div class="mainContainer">
+            <div class="promptContainer">
+                <textarea name="" id="" class="promptInput" placeholder="Enter Your Name..." required autofocus></textarea>
+                <button type="button" class="promptButton">
+                    <i class="fa-solid fa-dice"></i>
+                </button>
+                <div id="loveLetter"></div>
+                 <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-letter">💌</div>
+            </div>
+            </div>
+            <div class="houses">
+                <button type="button" class="checkButton">
+                    <i class="fa-solid fa-check"></i>
+                </button>
+                <a href="letterpage/createLoveLetter.html" class="heartStorage">
+                    <i class="fa-solid fa-clipboard"></i>
+                </a>
+                <button type="button" id="downloadBtn" class="downloadButton">
+                    <i class="fa-solid fa-download"></i>
+                </button>
+                <form id="emailForm" class="hidden">
+                    <!-- <input type="email" id="recipientEmail" placeholder="Enter recipient's email" required /> -->
+                    <button class="send-btn" data-index="0">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            <div id="letterStorage">
+            </div>
+        </div>
+    </div>
+    <script src="./love.js"></script>
+</body>
+</html>

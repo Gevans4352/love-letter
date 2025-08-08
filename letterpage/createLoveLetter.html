@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Diary</title>
+    <link rel="stylesheet" href="./createLoveLetter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link rel="icon" href="../logo 1.svg">
+</head>
+<body>
+    <a href="../love.html" class="backButton">
+    <i class="fa-solid fa-arrow-left"></i>
+    </a>
+    <div class="container">
+        <h1>Your Love Letters</h1>
+        <form id="searchForm" onsubmit="return false;">
+            <div class="input-wrapper">
+                <input type="text" placeholder="Search" required />
+                <button type="submit" id="search-icon">
+                    <div id="search-icon-circle"></div>
+                    <span></span>
+                </button>
+            </div>
+        </form>
+        <div id="lettersList"></div>
+    </div>
+  <script type="module" src="./createLoveLetter.js"></script>
+</body>
+</html>
